@@ -145,7 +145,7 @@ type VolumeAttributesClassTestDriver interface {
 	GetVolumeAttributesClass(ctx context.Context, config *PerTestConfig) *storagev1.VolumeAttributesClass
 }
 
-// CustomTimeoutsTestDriver represents an interface fo a TestDriver that supports custom timeouts.
+// CustomTimeoutsTestDriver represents an interface for a TestDriver that supports custom timeouts.
 type CustomTimeoutsTestDriver interface {
 	TestDriver
 	GetTimeouts() *framework.TimeoutContext
